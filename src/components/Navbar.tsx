@@ -91,7 +91,7 @@ export function Navbar() {
             aria-current={location.pathname.startsWith("/blogs") ? "page" : undefined}
             onClick={() => setMenuOpen(false)}
           >
-            Daily Blogs <span aria-hidden="true">↗</span>
+            Daily Blogs
           </Link>
         </nav>
 
