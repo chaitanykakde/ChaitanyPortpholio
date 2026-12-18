@@ -38,14 +38,14 @@ export type LeetCodeTelemetry = {
 
 /** Verified fallback (synced from public LeetCode profile). */
 export const leetcodeTelemetryFallback: LeetCodeTelemetry = {
-  totalSolved: 778,
+  totalSolved: 783,
   easy: 213,
-  medium: 459,
-  hard: 106,
-  maxStreak: 166,
+  medium: 462,
+  hard: 108,
+  maxStreak: 170,
   contestRating: 1738,
   topPercentage: 11.65,
-  globalRanking: 77723,
+  globalRanking: 76546,
 };
 
 export type CodeforcesProfile = {
