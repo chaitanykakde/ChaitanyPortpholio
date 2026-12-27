@@ -38,14 +38,14 @@ export type LeetCodeTelemetry = {
 
 /** Verified fallback (synced from public LeetCode profile). */
 export const leetcodeTelemetryFallback: LeetCodeTelemetry = {
-  totalSolved: 783,
-  easy: 213,
-  medium: 462,
-  hard: 108,
-  maxStreak: 170,
-  contestRating: 1738,
-  topPercentage: 11.65,
-  globalRanking: 76546,
+  totalSolved: 804,
+  easy: 220,
+  medium: 471,
+  hard: 113,
+  maxStreak: 180,
+  contestRating: 1812,
+  topPercentage: 8,
+  globalRanking: 71386,
 };
 
 export type CodeforcesProfile = {
@@ -77,12 +77,12 @@ export const codeforces: CodeforcesProfile = {
 };
 
 export const codeforcesTelemetryFallback: CodeforcesTelemetry = {
-  rating: 653,
-  maxRating: 653,
+  rating: 1119,
+  maxRating: 1119,
   rank: "newbie",
   maxRank: "newbie",
-  contests: 2,
-  solved: 75,
+  contests: 5,
+  solved: 83,
   maxStreak: 7,
   firstName: "Chaitany",
   lastName: "Kakde",
