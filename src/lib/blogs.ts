@@ -7,8 +7,8 @@ export type BlogPost = {
   body: string;
 };
 
-const ISO_FILE = /(\d{4})-(\d{2})-(\d{2})\.(?:txt|text)$/;
-const DAY_FIRST_FILE = /(\d{2})-(\d{2})-(\d{4})\.(?:txt|text)$/;
+const ISO_FILE = /(\d{4})[-._](\d{2})[-._](\d{2})\.(?:txt|text)$/;
+const DAY_FIRST_FILE = /(\d{2})[-._](\d{2})[-._](\d{4})\.(?:txt|text)$/;
 
 const files = import.meta.glob("../content/blogs/*.{txt,text}", {
   query: "?raw",
